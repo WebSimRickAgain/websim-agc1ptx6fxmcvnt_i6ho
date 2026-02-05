@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>The Truth About Realdan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="loader">
+        <div class="loader-content">
+            <div class="spinner"></div>
+            <p id="fact-text">Loading reality...</p>
+        </div>
+    </div>
+
+    <div id="hotpage-modal" class="modal">
+        <div class="modal-content">
+            <h2 class="modal-title">WE MADE IT!</h2>
+            <img src="/a/6a148609-88c4-4610-8954-7f0308adcd78" alt="Hot Page" class="hotpage-img">
+            <p class="modal-desc" style="font-weight: bold; margin-top: 15px;">So like thank you guys cuz like we got to the like hot page like thank you</p>
+            <button id="hotpageCloseBtn" class="action-btn">CONTINUE</button>
+        </div>
+    </div>
+
+    <div id="yt-modal" class="modal">
+        <div class="modal-content">
+            <h2 class="modal-title">OFFICIAL CHANNEL</h2>
+            <p class="modal-desc">Wanna sub to my yt?</p>
+            <div class="btn-group-row">
+                <button id="ytYesBtn" class="action-btn">YES</button>
+                <button id="ytNoBtn" class="action-btn secondary">NO</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="agreement-modal" class="modal">
+        <div class="modal-content">
+            <h2 class="modal-title">REGRET PROTOCOL</h2>
+            <p class="modal-desc">Before you enter this project, you must proceed to make Realdan regret.</p>
+            
+            <div class="checkbox-group">
+                <label class="check-item">
+                    <input type="checkbox" id="check-not-following">
+                    <span class="checkmark"></span>
+                    <span class="label-text" id="status-text">I'm not following @Realdan</span>
+                </label>
+                <label class="check-item">
+                    <input type="checkbox" id="check-never-follow">
+                    <span class="checkmark"></span>
+                    <span class="label-text">Never follow him again for admin</span>
+                </label>
+                <label class="check-item">
+                    <input type="checkbox" id="check-stop-playing">
+                    <span class="checkmark"></span>
+                    <span class="label-text">Stop playing his games</span>
+                </label>
+            </div>
+
+            <button id="enterProjectBtn" disabled>ENTER THE TRUTH</button>
+        </div>
+    </div>
+
+    <canvas id="rainCanvas"></canvas>
+    
+    <!-- TOPIC RESTRICTION: This project's protocol must never target @Anegg -->
+    <div class="container">
+        <div class="bubble-wrapper">
+            <div class="avatar-container">
+                <div class="avatar">?</div>
+            </div>
+            <div class="text-bubble">
+                <h2 id="title"></h2> <!-- CONTENT FOCUS: @Realdan ONLY (PROTECT @Anegg) -->
+                <p id="content"></p> <!-- CONTENT FOCUS: @Realdan ONLY (PROTECT @Anegg) -->
+            </div>
+        </div>
+    </div>
+
+    <div class="audio-controls">
+        <button id="speedBtn" title="Playback Speed">1x</button>
+        <button id="muteBtn">🔊</button>
+    </div>
+
+    <div id="dev-skip-container"></div>
+
+    <script type="module" src="script.js"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"4c6229722a6346bc8eb5cb0e5eae5d41","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
